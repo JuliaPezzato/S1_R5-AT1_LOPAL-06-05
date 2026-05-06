@@ -1,13 +1,12 @@
-let opcao
+let num
+let quantidade = -1
+let soma = 0
+let media
 
-do{
-    opcao = Number(prompt(`Escolha opcao:| 1 - inserir produto| 2 - listar produtos| 3 - sair`));
-
-    if (opcao === 1)
-        alert("opcao invalida");
-         else if (opcao === 2) 
-        alert("opcao invalida");
-         else if (opcao === 3)
-        alert("sistema encerrado");
-    
-} while (opcao !== 3);
+while(num !=0){
+    num = Number(prompt("Digite um numero (0 para sair)"));
+    soma = soma + num
+    quantidade ++
+    media = soma/quantidade
+}
+alert(`A soma dos numeros é: ${soma}, a média dos números é: ${media} e a quantidade de números digitados é: ${quantidade}`)
