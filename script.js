@@ -1,5 +1,13 @@
-let tabuada = Number(prompt("Digite um numero para ver a tabuada dele com o 10"));
-for( let i = 0; i < 11; i++){
-    let result = tabuada * i;
-    alert(`${tabuada} * ${i} = ${result}`)
-}
+let opcao
+
+do{
+    opcao = Number(prompt(`Escolha opcao:| 1 - inserir produto| 2 - listar produtos| 3 - sair`));
+
+    if (opcao === 1)
+        alert("opcao invalida");
+         else if (opcao === 2) 
+        alert("opcao invalida");
+         else if (opcao === 3)
+        alert("sistema encerrado");
+    
+} while (opcao !== 3);
